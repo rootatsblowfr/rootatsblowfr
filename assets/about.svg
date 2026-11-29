@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1000" height="296" viewBox="0 0 1000 296">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;white-space:pre}</style>
+
+<style>.l{animation:in .3s ease backwards}@keyframes in{from{opacity:0}to{opacity:1}}</style>
+<rect width="1000" height="296" fill="#282828"/>
+<rect width="1000" height="36" fill="#3c3836"/>
+<rect x="16" y="12" width="12" height="12" fill="#fb4934"/>
+<rect x="36" y="12" width="12" height="12" fill="#fabd2f"/>
+<rect x="56" y="12" width="12" height="12" fill="#b8bb26"/>
+<text x="500" y="24" font-size="13" text-anchor="middle" fill="#a89984">~/whoami.toml</text>
+<rect x="1" y="1" width="998" height="294" fill="none" stroke="#504945" stroke-width="2"/>
+<text class="l" style="animation-delay:0.25s" x="36" y="78" font-size="17" fill="#ebdbb2"><tspan fill="#8ec07c">root@sblow.fr</tspan><tspan fill="#a89984">:</tspan><tspan fill="#83a598">~</tspan><tspan fill="#a89984">$</tspan> <tspan fill="#ebdbb2">cat whoami.toml</tspan></text>
+<text class="l" style="animation-delay:0.47s" x="36" y="108" font-size="17" fill="#ebdbb2"><tspan fill="#8ec07c">pseudo</tspan>   <tspan fill="#a89984">=</tspan> <tspan fill="#b8bb26">"SBlow"</tspan></text>
+<text class="l" style="animation-delay:0.69s" x="36" y="138" font-size="17" fill="#ebdbb2"><tspan fill="#8ec07c">role</tspan>     <tspan fill="#a89984">=</tspan> <tspan fill="#b8bb26">"dev, du PCB au serveur en passant par la DS"</tspan></text>
+<text class="l" style="animation-delay:0.91s" x="36" y="168" font-size="17" fill="#ebdbb2"><tspan fill="#8ec07c">marque</tspan>   <tspan fill="#a89984">=</tspan> <tspan fill="#b8bb26">"SB'"</tspan>  <tspan fill="#928374"># Music, Office, Mail, Chat, Shield, ID...</tspan></text>
+<text class="l" style="animation-delay:1.13s" x="36" y="198" font-size="17" fill="#ebdbb2"><tspan fill="#8ec07c">credo</tspan>    <tspan fill="#a89984">= [</tspan> <tspan fill="#b8bb26">"natif, jamais de WebView"</tspan><tspan fill="#a89984">,</tspan> <tspan fill="#b8bb26">"tout intégré"</tspan> <tspan fill="#a89984">]</tspan></text>
+<text class="l" style="animation-delay:1.35s" x="36" y="228" font-size="17" fill="#ebdbb2"><tspan fill="#8ec07c">methode</tspan>  <tspan fill="#a89984">=</tspan> <tspan fill="#b8bb26">"petites étapes, validées une par une"</tspan></text>
+<text class="l" style="animation-delay:1.57s" x="36" y="258" font-size="17" fill="#ebdbb2"><tspan fill="#8ec07c">theme</tspan>    <tspan fill="#a89984">=</tspan> <tspan fill="#b8bb26">"spt-gruvbox"</tspan>  <tspan fill="#928374"># angles droits, JetBrains Mono</tspan></text>
+</svg>

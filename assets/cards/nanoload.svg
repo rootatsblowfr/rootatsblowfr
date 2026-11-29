@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="490" height="180" viewBox="0 0 490 180">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;white-space:pre}</style>
+
+<rect width="490" height="180" fill="#1d2021"/>
+<rect x="0" y="0" width="6" height="180" fill="#fabd2f"/>
+<rect x="1" y="1" width="488" height="178" fill="none" stroke="#3c3836" stroke-width="2"/>
+<text x="24" y="38" font-size="20" font-weight="800" fill="#fabd2f">nanoload</text>
+<rect x="363" y="20" width="107" height="22" fill="#fabd2f"/>
+<text x="416.5" y="35" font-size="11" font-weight="700" text-anchor="middle" fill="#1d2021">EXPÉRIMENTAL</text>
+<text x="24" y="60" font-size="12" fill="#928374">mobile / depuis 2026-07</text>
+<text x="24" y="88" font-size="13.5" fill="#ebdbb2">Sideloader d'apps watchOS sur Apple Watch, depuis</text>
+<text x="24" y="107" font-size="13.5" fill="#ebdbb2">Windows.</text>
+<rect x="24" y="142" width="56" height="22" fill="#3c3836"/><text x="52" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">Python</text><rect x="86" y="142" width="117" height="22" fill="#3c3836"/><text x="144.5" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">pymobiledevice3</text><rect x="209" y="142" width="50" height="22" fill="#3c3836"/><text x="234" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">zsign</text>
+
+</svg>

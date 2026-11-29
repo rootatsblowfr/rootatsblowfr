@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1000" height="280" viewBox="0 0 1000 280">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;white-space:pre}</style>
+
+<style>
+  .type{animation:type 3.2s steps(54) .4s backwards}
+  @keyframes type{from{width:0}to{width:540px}}
+  .cur{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+</style>
+<rect width="1000" height="280" fill="#1d2021"/>
+<rect x="1" y="1" width="998" height="278" fill="none" stroke="#3c3836" stroke-width="2"/>
+<text x="80" y="150" font-size="112" font-weight="800" fill="#fb4934">SBlow</text>
+<text x="74" y="144" font-size="112" font-weight="800" fill="#fabd2f">SBlow</text>
+<rect x="470" y="70" width="6" height="86" fill="#504945"/>
+<text x="500" y="98" font-size="22" fill="#ebdbb2">dev, du PCB au serveur</text>
+<text x="500" y="130" font-size="22" fill="#a89984">l'écosystème <tspan fill="#fabd2f">SB'</tspan></text>
+<text x="500" y="152" font-size="14" fill="#928374">30 projets sur SB'Labs</text>
+<clipPath id="c"><rect class="type" x="80" y="196" height="30" width="540"/></clipPath>
+<g clip-path="url(#c)"><text x="80" y="218" font-size="16" fill="#8ec07c">root@sblow.fr<tspan fill="#ebdbb2">:</tspan><tspan fill="#83a598">~</tspan><tspan fill="#ebdbb2">$ ./sb</tspan><tspan fill="#fe8019"> --music --office --chat --shield</tspan><tspan class="cur" fill="#fabd2f"> █</tspan></text></g>
+</svg>

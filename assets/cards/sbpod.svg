@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="490" height="180" viewBox="0 0 490 180">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;white-space:pre}</style>
+
+<rect width="490" height="180" fill="#1d2021"/>
+<rect x="0" y="0" width="6" height="180" fill="#fabd2f"/>
+<rect x="1" y="1" width="488" height="178" fill="none" stroke="#3c3836" stroke-width="2"/>
+<text x="24" y="38" font-size="20" font-weight="800" fill="#fabd2f">SB'Pod</text>
+<rect x="363" y="20" width="107" height="22" fill="#fabd2f"/>
+<text x="416.5" y="35" font-size="11" font-weight="700" text-anchor="middle" fill="#1d2021">EXPÉRIMENTAL</text>
+<text x="24" y="60" font-size="12" fill="#928374">matériel / depuis 2026-07</text>
+<text x="24" y="88" font-size="13.5" fill="#ebdbb2">Baladeur connecté SB'Music dans un boîtier d'iPod</text>
+<text x="24" y="107" font-size="13.5" fill="#ebdbb2">Classic.</text>
+<rect x="24" y="142" width="70" height="22" fill="#3c3836"/><text x="59" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">KiCad 10</text><rect x="100" y="142" width="130" height="22" fill="#3c3836"/><text x="165" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">Allwinner T113-S3</text><rect x="236" y="142" width="76" height="22" fill="#3c3836"/><text x="274" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">Buildroot</text><rect x="318" y="142" width="70" height="22" fill="#3c3836"/><text x="353" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">PCM5102A</text><rect x="394" y="142" width="63" height="22" fill="#3c3836"/><text x="425.5" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">BQ24074</text>
+
+</svg>

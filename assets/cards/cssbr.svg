@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="490" height="180" viewBox="0 0 490 180">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;white-space:pre}</style>
+
+<rect width="490" height="180" fill="#1d2021"/>
+<rect x="0" y="0" width="6" height="180" fill="#928374"/>
+<rect x="1" y="1" width="488" height="178" fill="none" stroke="#3c3836" stroke-width="2"/>
+<text x="24" y="38" font-size="20" font-weight="800" fill="#fabd2f">CS:S Battle Royale</text>
+<rect x="400" y="20" width="70" height="22" fill="#928374"/>
+<text x="435" y="35" font-size="11" font-weight="700" text-anchor="middle" fill="#1d2021">ARCHIVÉ</text>
+<text x="24" y="60" font-size="12" fill="#928374">jeu / depuis 2026-08</text>
+<text x="24" y="88" font-size="13.5" fill="#ebdbb2">Mod Battle Royale pour Counter-Strike: Source, sous</text>
+<text x="24" y="107" font-size="13.5" fill="#ebdbb2">forme de plugin SourceMod.</text>
+<rect x="24" y="142" width="76" height="22" fill="#3c3836"/><text x="62" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">SourceMod</text><rect x="106" y="142" width="83" height="22" fill="#3c3836"/><text x="147.5" y="157" font-size="11" text-anchor="middle" fill="#8ec07c">SourcePawn</text>
+
+</svg>
