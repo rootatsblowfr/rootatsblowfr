@@ -12,6 +12,7 @@ const path = require("path");
 const ROOT = path.resolve(__dirname, "..");
 const SRC = process.argv[2] || path.join(ROOT, "..", "SBLabs", "projects.js");
 const USER = "rootatsblowfr";
+const LABS = "https://labs.sblow.fr";
 
 // Projets SB'Labs qu'on ne montre pas sur le profil (trop perso).
 const SKIP = new Set(["hass-mi5"]);
@@ -85,7 +86,7 @@ function header() {
 <rect x="470" y="70" width="6" height="86" fill="${C.bg2}"/>
 <text x="500" y="98" font-size="22" fill="${C.fg}">dev, du PCB au serveur</text>
 <text x="500" y="130" font-size="22" fill="${C.fg4}">l'écosystème <tspan fill="${C.yellow}">SB'</tspan></text>
-<text x="500" y="152" font-size="14" fill="${C.gray}">${ALL.length} projets sur SB'Labs</text>
+<text x="500" y="152" font-size="14" fill="${C.gray}">${ALL.length} projets sur labs.sblow.fr</text>
 <clipPath id="c"><rect class="type" x="80" y="196" height="30" width="${(n * cw).toFixed(0)}"/></clipPath>
 <g clip-path="url(#c)"><text x="80" y="218" font-size="16" fill="${C.aqua}">root@sblow.fr<tspan fill="${C.fg}">:</tspan><tspan fill="${C.blue}">~</tspan><tspan fill="${C.fg}">$ ./sb</tspan><tspan fill="${C.orange}"> --music --office --chat --shield</tspan><tspan class="cur" fill="${C.yellow}"> █</tspan></text></g>`);
 }
@@ -203,6 +204,7 @@ function labsStats() {
 <rect width="${W}" height="${H}" fill="${C.bg0h}"/>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" fill="none" stroke="${C.bg1}" stroke-width="2"/>
 <text x="30" y="46" font-size="20" font-weight="800" fill="${C.yellow}">SB'Labs <tspan fill="${C.fg4}" font-size="15" font-weight="400">/ ${total} projets</tspan></text>
+<text x="${W - 30}" y="46" font-size="14" text-anchor="end" fill="${C.orange}">labs.sblow.fr &gt;</text>
 ${bar}
 ${legend}
 <text x="30" y="148" font-size="13" fill="${C.gray}">technos les plus utilisées</text>
@@ -280,7 +282,7 @@ function readme() {
   const DIV = `\n<p align="center">${img("assets/divider.svg", "")}</p>\n`;
   const cardImg = (p) => {
     const i = `<img src="assets/cards/${p.id}.svg" width="49%" alt="${esc(p.name)} : ${esc(p.tagline)}" />`;
-    return p.links && p.links[0] ? `<a href="${p.links[0].url}">${i}</a>` : i;
+    return `<a href="${p.links && p.links[0] ? p.links[0].url : `${LABS}/#${p.id}`}">${i}</a>`;
   };
   const section = (s) => {
     const list = byStatus(s);
@@ -303,6 +305,7 @@ ${navBadge("activité", C.red, "#activite")}
 
 <p align="center">
 ${linkBadge("portfolio", "sblow.fr", C.yellow, "https://sblow.fr", "googlechrome")}
+${linkBadge("SB'Labs", "labs.sblow.fr", C.green, LABS, "flask")}
 ${linkBadge("SB'Music", "sb-music.com", C.red, "https://sb-music.com", "applemusic")}
 ${linkBadge("SB'Chat", "chat.sblow.fr", C.aqua, "https://chat.sblow.fr", "socketdotio")}
 ${linkBadge("API", "dev.sb-music.com", C.blue, "https://dev.sb-music.com/docs", "openapiinitiative")}
@@ -312,7 +315,7 @@ ${DIV}
 <p align="center">${img("assets/about.svg", "whoami : SBlow, dev, du PCB au serveur. Natif, tout intégré.")}</p>
 ${DIV}
 <a name="projets"></a>
-<p align="center">${img("assets/sblabs-stats.svg", `SB'Labs : ${ALL.length} projets`)}</p>
+<p align="center"><a href="${LABS}">${img("assets/sblabs-stats.svg", `SB'Labs : ${ALL.length} projets`)}</a></p>
 
 ${section("stable")}
 ${section("experimental")}
